@@ -1,0 +1,27 @@
+<html>
+<body>
+
+    <h1>my first javascript</h1>
+    <p id="demo">javascript bisa mengubah style text di html</p>
+
+    <script>
+        // Fungsi 1: Ubah ukuran, warna, dan latar belakang
+        function myfunction1() {
+            document.getElementById("demo").style.fontSize = "25px";
+            document.getElementById("demo").style.color = "red";
+            document.getElementById("demo").style.backgroundColor = "yellow";
+        }
+
+        // Fungsi 2: Ubah tampilan yang lain
+        function newfunction2() {
+            document.getElementById("demo").style.fontSize = "18px";
+            document.getElementById("demo").style.color = "blue";
+            document.getElementById("demo").style.backgroundColor = "lightgreen";
+        }
+    </script>
+
+    <button type="button" onclick="myfunction1()">klik aku</button>
+    <button type="button" onclick="newfunction2()">panggil function baru</button>
+
+</body>
+</html>
